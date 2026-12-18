@@ -1,4 +1,5 @@
 # Certified examples: real solutions of small lossless power-flow networks
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25388106.svg)](https://doi.org/10.5281/zenodo.25388106)
 
 Certified computational examples about how many **real solutions** the lossless power-flow equations can have on small, fully connected networks, together with the code that found and checked them.
 

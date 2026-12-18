@@ -1,0 +1,22 @@
+parameters (b12 b13 b14 b23 b24 b34 | P2 P3 P4): 0.777616405 0.114595488 0.716203034 1.93681258 1.15274052 1.30203197 | 0 0 0
+CERTIFIED  (theta2, theta3, theta4) = (0.0, 0.0, 0.0)  box radius 1.0e-30  det J = 12.4
+CERTIFIED  (theta2, theta3, theta4) = (6.28318530718, 6.28318530718, 3.14159265359)  box radius 1.0e-30  det J = -1.273
+CERTIFIED  (theta2, theta3, theta4) = (3.11741507756, 3.12423346726, 6.25415561627)  box radius 1.0e-30  det J = 0.0003141
+CERTIFIED  (theta2, theta3, theta4) = (1.37588680445, 3.80389565402, 4.97079706495)  box radius 1.0e-30  det J = 0.07762
+CERTIFIED  (theta2, theta3, theta4) = (6.28318530718, 3.14159265359, 3.92682618625e-51)  box radius 1.0e-30  det J = -3.461
+CERTIFIED  (theta2, theta3, theta4) = (0.0, 3.14159265359, 3.14159265359)  box radius 1.0e-30  det J = 0.2457
+CERTIFIED  (theta2, theta3, theta4) = (1.84175031638, 4.4542999027, 5.18269130594)  box radius 1.0e-30  det J = 0.002286
+CERTIFIED  (theta2, theta3, theta4) = (4.90729850273, 2.47928965316, 1.31238824223)  box radius 1.0e-30  det J = 0.07762
+CERTIFIED  (theta2, theta3, theta4) = (4.4414349908, 1.82888540448, 1.10049400124)  box radius 1.0e-30  det J = 0.002286
+CERTIFIED  (theta2, theta3, theta4) = (4.473201062, 1.8698270507, 1.12422794245)  box radius 1.0e-30  det J = -0.002247
+CERTIFIED  (theta2, theta3, theta4) = (3.16577022962, 3.15895183991, 0.0290296909116)  box radius 1.0e-30  det J = 0.0003141
+CERTIFIED  (theta2, theta3, theta4) = (1.80998424518, 4.41335825647, 5.15895736473)  box radius 1.0e-30  det J = -0.002247
+CERTIFIED  (theta2, theta3, theta4) = (3.14159265359, 3.14159265359, 3.14159265359)  box radius 1.0e-30  det J = -7.849
+CERTIFIED  (theta2, theta3, theta4) = (3.14159265359, 6.28318530718, 6.28318530718)  box radius 1.0e-30  det J = -0.07237
+CERTIFIED  (theta2, theta3, theta4) = (3.14159265359, 3.44394657589e-61, 3.14159265359)  box radius 1.0e-30  det J = 0.008945
+CERTIFIED  (theta2, theta3, theta4) = (3.20089723949, 0.0106547038476, 3.0789042363)  box radius 1.0e-30  det J = -0.0178
+CERTIFIED  (theta2, theta3, theta4) = (3.08228806769, 6.27253060333, 3.20428107088)  box radius 1.0e-30  det J = -0.0178
+CERTIFIED  (theta2, theta3, theta4) = (3.14159265359, 3.14159265359, 6.28318530718)  box radius 1.0e-30  det J = -0.0001571
+
+18/18 boxes certified; min pairwise torus separation 0.02903 vs max box radius 1.0e-30 -> boxes disjoint
+RESULT: at least 18 distinct real solutions (rigorous)

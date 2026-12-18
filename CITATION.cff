@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these examples, please cite this repository."
+title: "Certified examples: real solutions of small lossless power-flow networks"
+type: software
+authors:
+  - family-names: "Collins"
+    given-names: "Jay"
+abstract: >-
+  Certified computational examples (Krawczyk interval-arithmetic certificates) of lossless 4-bus power-flow
+  networks with all 20 solutions real, networks with 18 real solutions and zero injection, a 4-bus network with
+  one line removed with all 16 solutions real, and a 5-bus network with 46 of 70 real. AI-assisted: produced
+  with Claude (Anthropic) in conversation with the author. Not peer reviewed.
+keywords:
+  - power flow
+  - real solutions
+  - Kuramoto model
+  - interval arithmetic
+  - certified computation
+license: MIT

@@ -1,0 +1,51 @@
+[
+ {
+  "name": "pf4_all20_injections",
+  "buses": 4,
+  "lines": 6,
+  "real_solutions": 20,
+  "description": "4-bus complete, inductive lines, small injections: all 20 solutions real"
+ },
+ {
+  "name": "pf4_family_eps1e-3",
+  "buses": 4,
+  "lines": 6,
+  "real_solutions": 20,
+  "description": "4-bus analytic family at eps = 1e-3: all 20 solutions real"
+ },
+ {
+  "name": "pf4_family_eps3e-3",
+  "buses": 4,
+  "lines": 6,
+  "real_solutions": 20,
+  "description": "4-bus analytic family at eps = 3e-3: all 20 solutions real"
+ },
+ {
+  "name": "pf4_18_zero_injection_inductive",
+  "buses": 4,
+  "lines": 6,
+  "real_solutions": 18,
+  "description": "4-bus complete, inductive lines, zero injection: 18 real of 20"
+ },
+ {
+  "name": "pf4_18_zero_injection_mixed",
+  "buses": 4,
+  "lines": 6,
+  "real_solutions": 18,
+  "description": "4-bus complete, mixed-sign lines, zero injection: 18 real of 20"
+ },
+ {
+  "name": "pf4_diamond_all16",
+  "buses": 4,
+  "lines": 5,
+  "real_solutions": 16,
+  "description": "4-bus with one line removed: all 16 solutions real"
+ },
+ {
+  "name": "pf5_46",
+  "buses": 5,
+  "lines": 10,
+  "real_solutions": 46,
+  "description": "5-bus complete: 46 real of 70"
+ }
+]

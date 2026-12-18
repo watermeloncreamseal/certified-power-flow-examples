@@ -1,0 +1,14 @@
+[
+ {
+  "eps": 0.001,
+  "starts": 20,
+  "converged": 20,
+  "distinct_found": 20
+ },
+ {
+  "eps": 0.003,
+  "starts": 20,
+  "converged": 20,
+  "distinct_found": 20
+ }
+]
